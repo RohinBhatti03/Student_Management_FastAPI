@@ -1,0 +1,34 @@
+[
+    {
+        "id": 1,
+        "name": "Amit",
+        "math": 78,
+        "science": 82,
+        "english": 74,
+        "attendance": 88
+    },
+    {
+        "id": 2,
+        "name": "Neha",
+        "math": 92,
+        "science": 90,
+        "english": 85,
+        "attendance": 95
+    },
+    {
+        "id": 4,
+        "name": "Pooja",
+        "math": 85,
+        "science": 88,
+        "english": 90,
+        "attendance": 91
+    },
+    {
+        "id": 5,
+        "name": "Karan",
+        "math": 70,
+        "science": 75,
+        "english": 68,
+        "attendance": 80
+    }
+]
